@@ -3,6 +3,9 @@ name: Send Telegram Message
 on:
   workflow_dispatch:
 
+  schedule:
+    - cron: "0 0 * * *"
+
 jobs:
   send:
     runs-on: ubuntu-latest
