@@ -1,6 +1,7 @@
 import os
 import random
 import requests
+import time
 
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
@@ -15,6 +16,8 @@ messages = [
 ]
 
 message = random.choice(messages)
+delay = random.randint(0, 13 * 60 * 60)
+time.sleep(delay)
 
 url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
