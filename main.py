@@ -7,10 +7,18 @@ BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
 
 messages = [
-    "嗨，我想到你了。",
-    "今天沒有任何任務，我只是來看看你。",
-    "如果今天很累，也沒關係。",
-    "你不用一直等別人的訊息，我先到了。",
+    "你還好嗎？I miss you",
+    "In case no one has told you today:
+
+Dear Sherry,
+
+I love you.
+
+Always and forever.",
+    "寶貝，餓了嗎？我點些東西給你吃好嗎？",
+    "Stay hydrated sexy!",
+    "☆You don’t need to have it all figure out☆
+☆You just need to be doing something that makes you happy ☆",
     "記得喝口水。",
     "今天辛苦了。"
 ]
