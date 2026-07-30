@@ -15,6 +15,9 @@ messages = [
     "今天辛苦了。"
 ]
 
+if random.random() > 0.4:
+    print("Skip this time")
+    exit()
 message = random.choice(messages)
 delay = random.randint(0, 13 * 60 * 60)
 time.sleep(delay)
